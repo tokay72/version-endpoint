@@ -16,3 +16,8 @@ jobs:
 
             - name: List files
               run: ls -la
+    whatsuppp:
+        runs-on: windows-latest
+        steps:
+            - name: Say Whatsuppp
+              run: echo "Whatsuppp from %OS%"
