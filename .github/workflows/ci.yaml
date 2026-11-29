@@ -1,23 +1,23 @@
 name: My First CI
 
 on:
-    push:
+  push:
 
 jobs:
-    hello:
-        runs-on: ubuntu-latest
+  hello:
+    runs-on: ubuntu-latest
 
-        steps:
-            - name: Say Hello
-              run: echo "Hello from GitHub Actions"
+    steps:
+      - name: Say Hello
+        run: echo "Hello from GitHub Actions"
 
-            - name: Show current directory
-              run: pwd
+      - name: Show current directory
+        run: pwd
 
-            - name: List files
-              run: ls -la
-    whatsuppp:
-        runs-on: windows-latest
-        steps:
-            - name: Say Whatsuppp
-              run: echo "Whatsuppp from" %OS%
+      - name: List files
+        run: ls -la
+  whatsuppp:
+    runs-on: windows-latest
+    steps:
+      - name: Say Whatsuppp
+        run: echo %OS% "Whatsuppp from"
