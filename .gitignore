@@ -1,14 +1,7 @@
-#node_modules
 node_modules/
-
-#env files
 .env
-
-#log files
 *.log
-logs/
-
-#artifacs
-dist/
-build/
-artifacts/
+.DS_Store
+.terraform/
+*.tfstate
+*.tfstate.backup
