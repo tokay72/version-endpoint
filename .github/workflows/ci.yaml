@@ -20,4 +20,4 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Say Whatsuppp
-        run: echo %OS%
+        run: echo %OS% "Whatsuppp from "
