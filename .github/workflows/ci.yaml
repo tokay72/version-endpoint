@@ -21,5 +21,3 @@ jobs:
     steps:
       - name: Say Whatsuppp
         run: echo %OS% "Whatsuppp from "
-
-test mor
