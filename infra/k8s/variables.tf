@@ -7,7 +7,7 @@ variable "image" {
 variable "replicas" {
   description = "How many copies of orders-api"
   type        = number
-  default     = 2
+  default     = 4
 }
 
 variable "app_port" {
