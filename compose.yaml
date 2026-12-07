@@ -2,7 +2,7 @@ services:
   api:
     build: .
     ports:
-      - "3000:3000"
+      - "3000:3001"
     environment:
       DATABASE_URL: postgres://postgres:devpass@db:5432/orders
     depends_on:
