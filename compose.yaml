@@ -1,6 +1,6 @@
 services:
   api:
-    build: ____
+    build: .
     ports:
       - "3000:3000"
     environment:
@@ -8,18 +8,18 @@ services:
     depends_on:
       db:
         condition: service_healthy
-
+ 
   db:
     image: postgres:16-alpine
     environment:
       POSTGRES_PASSWORD: devpass
       POSTGRES_DB: orders
     volumes:
-      - ____:/var/lib/postgresql/data
+      - orders-data:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres"]
       interval: 5s
       retries: 5
-
+ 
 volumes:
-  ____:
+  orders-data:
